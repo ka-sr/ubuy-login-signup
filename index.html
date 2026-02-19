@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ubuy Login and Sinup</title>
+<link rel="stylesheet" href="style.css" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+  <div class="card">
+  <div class="buton">
+    <div class="tab active" onclick="Loginbutton()">Log In</div>
+    <div class="tab" onclick="Signupbutton()">Sign Up</div>
+  </div>
+  <form id="login-page" class="form" onsubmit="event.preventDefault(); validatelogin();">
+    <input class="in" type="email" id="loginEmail" placeholder="Email Address *" />
+<p class="error" id="loginEmailError"></p>
+
+   <div class="dir">
+      <div class="button-contain">
+      <button class="change-btn active" onclick="changelogin('password')">password</button>
+      <button class="change-btn" onclick="changelogin('otp')">Otp</button>
+      </div>
+    <div class="input-data">
+      <input type="password" id="logindata" placeholder="Password *">
+      <span class="material-symbols-outlined eye"  onclick="toglepwd()">visibility</span>
+    </div>
+  </div>
+    <a href="#" class="forgot">Forgot your password?</a>
+
+    <button class="btttn" onclick="validatelogin()">Login</button>
+
+
+    <div class="images">
+      <img src="assets/google.png" alt="Google">
+      <img src="assets/fb.png" alt="fb">
+      <img src="assets/apple.png" alt="apple">
+      <img src="assets/paypal.png"alt="paypal">
+      <span>Login with images Accounts</span>
+    </div>
+
+  </form>
+
+  <form id="signup-page" class="form hidden" onsubmit="event.preventDefault(); validatesignup();">
+
+
+    <input class="in" type="email" id="signupEmail" placeholder="Email Address *" />
+<p class="error" id="signupEmailError"></p>
+
+    <div class="dir">
+    <div class="button-contain">
+      <button class="change-btn active" onclick="changeSignup('otp')">OTP</button>
+      <button class="change-btn" onclick="changeSignup('password')">Password</button>
+    </div>
+
+    <div class="input-data">
+      <input type="text" id="signupdata" placeholder="OTP *">
+    </div>
+
+    </div>
+     <a href="#" class="forgot">Get OTP?</a>
+
+
+    <label class="mail">
+      <input type="checkbox">
+      Join our mailing List Get updates on Rollback special pricing hot new iten gift ideas and more
+    </label>
+  <div class="cap">
+
+  <label class="cap-left">
+    <input type="checkbox" id="robo">
+    <span>I am not a robot</span>
+  </label>
+
+  <div class="cap-right">
+    <img class="cap-img" src="assets/recaptha.png" alt="recaptcha">
+    <div class="text">
+      reCAPTCHA <br>
+      Privacy - Terms
+    </div>
+  </div>
+</div>
+  <button class="btttn" onclick="validatesignup()">Register</button>
+
+<p class="terms">
+  By continuing, you agree to Ubuy's <u>Terms and Conditions</u>
+</p>
+<div class="images">
+      <img src="assets/google.png" alt="Google">
+      <img src="assets/fb.png" alt="fb">
+      <img src="assets/apple.png" alt="apple">
+      <img src="assets/paypal.png"alt="paypal">
+      <span>Login with images Accounts</span>
+ </div>
+</form>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
